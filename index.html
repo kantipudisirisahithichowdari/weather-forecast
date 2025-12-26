@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="top-bar">
+    <button class="gps-btn" id="refreshLocation">📍 Use My Location</button>
+    <div class="unit-toggle">
+      <span>°C</span>
+      <label class="switch">
+        <input type="checkbox" id="unitSwitch" />
+        <span class="slider"></span>
+      </label>
+      <span>°F</span>
+    </div>
+  </div>
+
+  <h1 class="app-title">🌤️ Weather Dashboard</h1>
+
+  <div class="search-section">
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search city..." />
+      <button id="searchBtn">Search</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+  </div>
+
+  <div class="weather-cards" id="weatherCards"></div>
+
+  <div class="chart-section hidden" id="chartSection">
+    <h3>Hourly Forecast</h3>
+    <canvas id="tempChart"></canvas>
+  </div>
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

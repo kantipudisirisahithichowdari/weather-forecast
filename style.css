@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  transition: background 0.8s ease;
+}
+
+.top-bar {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 12px 18px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+.search-container input {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 15px;
+  flex: 1;
+  font-size: 16px;
+  color: #fff;
+}
+
+.search-container input::placeholder {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.search-container button {
+  background: #fff;
+  color: #3b82f6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 6px;
+  transition: 0.3s;
+}
+
+.search-container button:hover {
+  background: #3b82f6;
+  color: #fff;
+}
+
+
+.gps-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.gps-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+
+.unit-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 22px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked+.slider {
+  background: #00c6ff;
+}
+
+input:checked+.slider:before {
+  transform: translateX(22px);
+}
+
+
+.weather-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.weather-card {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 45px;
+  border: 0.5px solid rgba(255, 255, 255, 0.4);
+  padding: 35px;
+  text-align: center;
+  backdrop-filter: blur(25px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25), inset 0 0 15px rgba(255, 255, 255, 0.2);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-6px);
+}
+
+.weather-icon {
+  width: 90px;
+  margin-bottom: 10px;
+}
+
+.weather-card h2 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.weather-card h3 {
+  font-size: 22px;
+}
+
+.location-sub {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 13px;
+}
+
+.detail-label {
+  opacity: 0.6;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  width: 28px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+.chart-section {
+  width: 90%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  border-radius: 40px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  margin-top: 30px;
+  transition: all 0.5s ease;
+}
+
+.chart-section.hidden {
+  display: none;
+}
+
+.chart-section h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#tempChart {
+  width: 100%;
+  max-width: 800px;
+  height: 200px;
+  margin: 0 auto;
+}
+
+#toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.85);
+  padding: 12px 28px;
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 0.5s;
+  color: #fff;
+  font-weight: 500;
+  z-index: 100;
+}
